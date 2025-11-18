@@ -1,4 +1,4 @@
-const API_URL = "https://backend-prova.azurewebsites.net/api/alunos";
+const API_URL = "app-prova2-ffh7gzfwb4bqgsft.canadacentral-01.azurewebsites.net/api/alunos";
 
 document.getElementById("form").addEventListener("submit", async (e) => {
   e.preventDefault();
